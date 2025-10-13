@@ -15,12 +15,8 @@ perserverance, and fate throughout the story.
 
 The town elder of Dirtmouth, who greets you when you enter the town.
 ### *Cornifer*
-![Cornifer](https://static.wikia.nocookie.net/hollowknight/images/1/1f/Npc_mapper.png/revision/latest/scale-to-width-down/250?cb=20190405191530)
-
 A cartographer who can be found mapping the different areas of Hallownest, and singing a cheery tune while he works.
 ### *Iselda*
-![Iselda](https://static.wikia.nocookie.net/hollowknight/images/5/50/Iselda.png/revision/latest/smart/width/386/height/259?cb=20180924000532)
-
 A merchant who sells maps and tools at her shop in Dirtmouth. Also Cornifer's wife.
 ### *Hornet*
 ![Hornet](https://www.zbrushcentral.com/uploads/default/original/4X/0/0/3/00381d506ffcaa701c5cd90e558a66eea0c6629f.jpeg)
